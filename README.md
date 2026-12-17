@@ -63,11 +63,17 @@
 - **Figma UI design**: 260+ screens and wireframes, including a 40+ screen Cricket Auction app and 200+ admin CMS screens
 - **Also**: HTML/CSS PDF and invoice layouts, table-based HTML emailers, and HTML5 banners in Google Web Designer
 
-### 🚀 Featured project
+### 🚀 Featured projects
 
 | Project | Description | Links |
 |---|---|---|
 | **Connectly** – Social Networking Website | React + Vite social app: feed, profiles, friends, group chats, notifications, search, dark mode and responsive UI. Built with Claude AI. | [Live demo](https://shahid-khan-992.github.io/connectly-social-network/) · [Code](https://github.com/shahid-khan-992/connectly-social-network) |
+| **Grocify** | Grocery store website with category pages and a Swiper testimonials slider · React, Tailwind CSS, React Router | [Live](https://shahid-khan-992.github.io/Grocify-Website/) · [Code](https://github.com/shahid-khan-992/Grocify-Website) |
+| **E-commerce Store** | Clothing store with category filters, cart with quantity and totals, wishlist and order summary · React, Tailwind CSS | [Live](https://shahid-khan-992.github.io/Ecommerce-website-React/) · [Code](https://github.com/shahid-khan-992/Ecommerce-website-React) |
+| **Taxi Driver Dashboard** | Dark-theme admin dashboard with stat cards and a Recharts earnings chart · React, Recharts | [Live](https://shahid-khan-992.github.io/Dashboard-React/) · [Code](https://github.com/shahid-khan-992/Dashboard-React) |
+| **Login & Signup** | Sign up, log in, reset password and protected routes with a REST API · React, React Router, MockAPI | [Live](https://shahid-khan-992.github.io/Login-Signup-React/) · [Code](https://github.com/shahid-khan-992/Login-Signup-React) |
+| **Portfolio Website** | Personal portfolio with services, projects, pricing and testimonial carousel · React, React Slick | [Live](https://shahid-khan-992.github.io/React-Portfolio-Website/) · [Code](https://github.com/shahid-khan-992/React-Portfolio-Website) |
+| **Foodie** | Food delivery landing page with a JSON-driven menu and add-to-cart sidebar · HTML, CSS, JavaScript | [Live](https://shahid-khan-992.github.io/Backery-Website/) · [Code](https://github.com/shahid-khan-992/Backery-Website) |
 
 ### 📊 GitHub stats
 
@@ -77,5 +83,7 @@
 </p>
 
 ---
+
+<p align="center">👉 <a href="https://github.com/shahid-khan-992?tab=repositories">See all repositories</a></p>
 
 <p align="center">💬 Open to collaborating on UI and front-end projects. Feel free to reach out!</p>
