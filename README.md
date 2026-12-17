@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://shahid-khan-992.github.io/"><img src="https://img.shields.io/badge/Portfolio-shahid--khan--992.github.io-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://shahid-khan-992.github.io/Shahid-Ayyub-UI-Developer-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20PDF-22D3EE?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Download resume" /></a>
-  <a href="https://www.linkedin.com/in/shahid-khan-2a4203446"><img src="https://img.shields.io/badge/LinkedIn-Shahid%20Ayyub-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/shahid-khan-843baa317"><img src="https://img.shields.io/badge/LinkedIn-Shahid%20Ayyub-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shahidayyubkn@gmail.com"><img src="https://img.shields.io/badge/Email-shahidayyubkn%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Nashik%2C%20India-5B4CF0?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Nashik, India" />
 </p>
